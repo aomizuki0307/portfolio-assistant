@@ -1,0 +1,13 @@
+# Dify API settings
+dify:
+  api_url: "https://api.dify.ai/v1"
+  timeout_seconds: 30
+
+# Bot behavior
+response_max_length: 4000
+stream_update_interval: 2.0
+conversation_ttl_minutes: 60
+
+# Logging
+log_level: "INFO"
+log_file: "portfolio-assistant.log"
