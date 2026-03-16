@@ -2,6 +2,8 @@
 
 An AI-powered Discord chatbot that answers questions about a developer's freelance portfolio using Retrieval-Augmented Generation (RAG). Built with [Dify](https://dify.ai/) as the knowledge-based backend and real-time SSE streaming.
 
+![Discord /help command](docs/discord-help-embed.png)
+
 ## Features
 
 - **Slash Commands** — `/ask`, `/help`, `/reset` with full Discord Application Command integration
@@ -36,6 +38,28 @@ PortfolioBot (discord.py)
             v
         Knowledge Base (RAG)
 ```
+
+## Database Schema (Discord Scraper Example)
+
+This project includes a sample SQLite relational schema designed for Discord server data extraction — rules, discussions, and voting results stored in a normalized database.
+
+See [`docs/discord-scraper-schema.sql`](docs/discord-scraper-schema.sql) for the full schema and [`docs/discord-scraper-erd.md`](docs/discord-scraper-erd.md) for the ER diagram.
+
+```mermaid
+erDiagram
+    servers        ||--o{ channels       : "has"
+    channels       ||--o{ items          : "contains"
+    items          ||--o{ comments       : "discussed in"
+    items          ||--o{ voting_rounds  : "voted on"
+    users          ||--o{ comments       : "authored"
+    users          ||--o{ votes          : "cast"
+    voting_rounds  ||--o{ votes          : "tallied in"
+    comments       ||--o{ attachments    : "attached to"
+    comments       o|--o| comments       : "replies to"
+```
+
+**8 tables** — servers, channels, users, items, comments, voting\_rounds, votes, attachments
+**1 view** — `vote_summary` (auto-computed percentages per round)
 
 ## Prerequisites
 
