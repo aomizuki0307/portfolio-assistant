@@ -109,26 +109,17 @@ Absolutely. I regularly onboard onto existing projects. I start by reading tests
 I include a 2-week bug-fix period after delivery at no extra cost. For ongoing maintenance, I offer monthly retainer plans or per-incident support depending on the project's needs.
 
 ### What size projects do you take on?
-I work on projects ranging from small scripts (a few hours) to multi-week development efforts. Minimum engagement is typically 5 hours for standalone tasks, or milestone-based for larger projects.
+I work on projects ranging from small scripts (a few hours) to multi-week development efforts. Larger projects are structured milestone-based.
 
 ## Engagement Details
 
 ### Contract Types
-- **Hourly**: $85/hour — Best for ongoing work, maintenance, or exploratory tasks
+- **Hourly** — Best for ongoing work, maintenance, or exploratory tasks
 - **Fixed Price**: Quoted per project based on scope — Best for well-defined deliverables
 - **Milestone-Based**: Payment tied to agreed milestones — Best for larger projects (2+ weeks)
 
-### Minimum Project Size
-- Minimum engagement: 5 hours (hourly) or $400 (fixed price)
-- Ideal project size: 10–80 hours
-
-### Response Time
-- Initial inquiry response: Within 24 hours
-- During active projects: Same-day response (within JST business hours)
-- Urgent issues: Available for priority handling with advance arrangement
-
-## Hourly Rate
-$85/hour — Includes clean code, tests, documentation, and ongoing support.
+### Rates
+Rates are quoted per project — please get in touch with a short description of what you need and I'll respond with an estimate. Every engagement includes clean code, tests, documentation, and a bug-fix period after delivery.
 
 ## Languages
 - Japanese: Native

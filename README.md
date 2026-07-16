@@ -111,7 +111,7 @@ python main.py
 |----------|----------|---------|-------------|
 | `DISCORD_BOT_TOKEN` | Yes | -- | Discord bot token |
 | `DIFY_API_KEY` | Yes | -- | Dify application API key |
-| `DIFY_API_URL` | No | `http://localhost/v1` | Dify API base URL |
+| `DIFY_API_URL` | No | `https://api.dify.ai/v1` | Dify API base URL |
 | `TIMEOUT_SECONDS` | No | `30` | HTTP request timeout |
 | `STREAM_UPDATE_INTERVAL` | No | `2.0` | Seconds between message edits during streaming |
 | `CONVERSATION_TTL_MINUTES` | No | `60` | Minutes before a session expires |

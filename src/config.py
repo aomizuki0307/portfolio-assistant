@@ -17,7 +17,7 @@ class BotConfig:
     """Resolved bot configuration."""
 
     discord_token: str = ""
-    dify_api_url: str = "http://localhost/v1"
+    dify_api_url: str = "https://api.dify.ai/v1"
     dify_api_key: str = ""
     response_max_length: int = 4000
     timeout_seconds: int = 30

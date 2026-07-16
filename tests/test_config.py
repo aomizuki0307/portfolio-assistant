@@ -9,7 +9,7 @@ class TestBotConfigDefaults:
     def test_default_values(self):
         config = BotConfig()
         assert config.discord_token == ""
-        assert config.dify_api_url == "http://localhost/v1"
+        assert config.dify_api_url == "https://api.dify.ai/v1"
         assert config.dify_api_key == ""
         assert config.response_max_length == 4000
         assert config.timeout_seconds == 30
