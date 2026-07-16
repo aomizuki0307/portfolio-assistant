@@ -1,5 +1,7 @@
 # Portfolio Assistant
 
+[![tests](https://github.com/aomizuki0307/portfolio-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/aomizuki0307/portfolio-assistant/actions/workflows/tests.yml)
+
 An AI-powered Discord chatbot that answers questions about a developer's freelance portfolio using Retrieval-Augmented Generation (RAG). Built with [Dify](https://dify.ai/) as the knowledge-based backend and real-time SSE streaming.
 
 ![Discord /help command](docs/discord-help-embed.png)
